@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Upload</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Upload Files</h1>
+        <form id="uploadForm">
+            <!-- API Token is set by default and hidden -->
+            <input type="hidden" id="tokenInput" value="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxNzU1MTg3OTE5Nzg2NDE2NDk5IiwianRpIjoiNTE4Mzc1M2EtNzZjOC00MjlhLTk1OWMtYzVhMjg3ZDIzOGM2IiwiVWlkIjoiYjdiNTM1NjEtZjdmMC00MDMxLTg1ZDUtMmU4ZTc3ZGVjZTkwIiwicm9sZXMiOlsiVXNlciIsIlN0dWRlbnQiXSwiZXhwIjoxNzU4NjA4NTcxLCJpc3MiOiJaYW1heWxQbGF0Zm9ybSIsImF1ZCI6IlphbWF5bFVzZXJzIn0.oCsVrHJc0Dmvz0qCOmJvrkxNslDJTKeALb5I81QLJv4" />
+            <label for="courseSelect">Course:</label>
+            <select id="courseSelect" required style="width:100%;margin-bottom:12px;"></select>
+            <label for="fileInput">Select File(s):</label>
+            <input type="file" id="fileInput" multiple required style="width:100%;margin-bottom:12px;" />
+            <label for="descriptionInput">Description:</label>
+            <input type="text" id="descriptionInput" placeholder="File description" style="width:100%;margin-bottom:12px;" />
+            <div style="text-align:left;margin-bottom:12px;">
+                <label><input type="checkbox" id="isSummaryMid"> Summary Mid</label>
+                <label><input type="checkbox" id="isSummaryFinal"> Summary Final</label>
+                <label><input type="checkbox" id="isPastExamMid"> Past Exam Mid</label>
+                <label><input type="checkbox" id="isPastExamFinal"> Past Exam Final</label>
+                <label><input type="checkbox" id="isBook"> Book</label>
+                <label><input type="checkbox" id="isPractical"> Practical</label>
+                <label><input type="checkbox" id="isOther"> Other</label>
+            </div>
+            <button type="submit">Upload</button>
+        </form>
+        <div id="fileList"></div>
+        <div id="statusMsg" style="margin-top:16px;"></div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
+
